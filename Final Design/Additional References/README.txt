@@ -16,7 +16,8 @@ Parts of the textbook referenced in the report:
 
 ## Formula Sheet
 
-The course formula sheet was used throughout Part 1 and was extensively used for the Part 2 equations (SPL, volume velocity, displacement, and closed-box relations). It is course material and is not included in this repository.
+The course formula sheet was used throughout Part 1 and was extensively used for the Part 2 equations (SPL, volume velocity,
+displacement, and closed-box relations). It is course material and is not included in this repository.
 
 ## Note
 
